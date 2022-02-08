@@ -1,1 +1,1 @@
-a side bar test
+a side bar test so this is just information in the sidebar
