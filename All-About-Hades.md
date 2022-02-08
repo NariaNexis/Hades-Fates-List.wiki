@@ -1,0 +1,1 @@
+Yup, Hades is a god and a video game.
